@@ -1,0 +1,3 @@
+application.name=GitPractice
+application.version=1.0
+database=MySQL
