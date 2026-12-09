@@ -5,6 +5,9 @@ public class Student {
         System.out.println("Practicing Git staging!");
         System.out.println("Login feature is under development!");
 
+
+        System.out.println("Local branch: New feature added");
+
         
         
     }
